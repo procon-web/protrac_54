@@ -1,0 +1,28 @@
+export default {
+  primary: '#1F6FEB',
+  primaryVariant: '#144EA8',
+  secondary: '#06B6D4',
+  success: '#16A34A',
+  warning: '#F59E0B',
+  danger: '#DC2626',
+  error: '#DC2626',
+  info: '#0891B2',
+  
+  background: '#F8FAFC',
+  surface: '#FFFFFF',
+  outline: '#E5E7EB',
+  border: '#E5E7EB',
+  text: '#0F172A',
+  textPrimary: '#0F172A',
+  textSecondary: '#475569',
+  onPrimary: '#FFFFFF',
+  primaryLight: '#EFF6FF',
+  muted: '#F1F5F9',
+  
+  backgroundDark: '#0B1220',
+  surfaceDark: '#111827',
+  outlineDark: '#273244',
+  textPrimaryDark: '#E5E7EB',
+  textSecondaryDark: '#9CA3AF',
+  mutedDark: '#0F172A',
+};

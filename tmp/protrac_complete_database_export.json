@@ -1,0 +1,1359 @@
+{
+  "exportMetadata": {
+    "exportDate": "2025-10-16T00:00:00Z",
+    "version": "1.0",
+    "description": "Complete ProTrac database export including all projects, users, companies, buildings, and sample data",
+    "application": "ProTrac Construction Management System"
+  },
+  "users": [
+    {
+      "id": "user1",
+      "email": "demo@protrac.com",
+      "name": "Demo User",
+      "role": "admin",
+      "companyId": "comp1",
+      "companyName": "ProTrac Systems",
+      "status": "active",
+      "createdAt": "2025-01-01T00:00:00Z"
+    },
+    {
+      "id": "superuser-001",
+      "email": "superuser",
+      "name": "Super User",
+      "role": "superuser",
+      "companyId": "admin-company",
+      "companyName": "ProTrac Admin",
+      "status": "active",
+      "createdAt": "2025-01-01T00:00:00Z"
+    },
+    {
+      "id": "1",
+      "name": "John Smith",
+      "email": "john@example.com",
+      "company": "ABC Construction",
+      "companyId": "comp2",
+      "role": "engineer",
+      "status": "active",
+      "createdAt": "2025-01-05T00:00:00Z"
+    },
+    {
+      "id": "2",
+      "name": "Jane Doe",
+      "email": "jane@example.com",
+      "company": "XYZ Electrical",
+      "companyId": "comp3",
+      "role": "contractor",
+      "status": "pending",
+      "createdAt": "2025-01-10T00:00:00Z"
+    },
+    {
+      "id": "3",
+      "name": "Bob Wilson",
+      "email": "bob@example.com",
+      "company": "ProTrac Systems",
+      "companyId": "comp1",
+      "role": "admin",
+      "status": "active",
+      "createdAt": "2025-01-15T00:00:00Z"
+    }
+  ],
+  "companies": [
+    {
+      "id": "comp1",
+      "name": "ProTrac Systems",
+      "type": "client",
+      "ceo": "John Smith",
+      "status": "active",
+      "email": "contact@protrac.com",
+      "address": "123 Construction Ave, Building City",
+      "telephone": "+1-555-0100",
+      "projectManagerName": "Michael Chen",
+      "projectManagerPosition": "Senior Project Manager",
+      "projectManagerMobile": "+1-555-0101",
+      "projectManagerZalo": "+1-555-0101",
+      "createdAt": "2025-01-01T00:00:00Z"
+    },
+    {
+      "id": "comp2",
+      "name": "ABC Construction",
+      "type": "contractor",
+      "ceo": "Jane Doe",
+      "status": "active",
+      "email": "info@abcconstruction.com",
+      "address": "456 Builder Street, Construction Town",
+      "telephone": "+1-555-0200",
+      "projectManagerName": "Sarah Johnson",
+      "projectManagerPosition": "Project Manager",
+      "projectManagerMobile": "+1-555-0201",
+      "projectManagerZalo": "+1-555-0201",
+      "createdAt": "2025-01-02T00:00:00Z"
+    },
+    {
+      "id": "comp3",
+      "name": "XYZ Electrical",
+      "type": "contractor",
+      "ceo": "Bob Johnson",
+      "status": "active",
+      "email": "contact@xyzelectrical.com",
+      "address": "789 Electrical Road, Power City",
+      "telephone": "+1-555-0300",
+      "projectManagerName": "David Lee",
+      "projectManagerPosition": "Electrical Project Manager",
+      "projectManagerMobile": "+1-555-0301",
+      "projectManagerZalo": "+1-555-0301",
+      "createdAt": "2025-01-03T00:00:00Z"
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj1",
+      "name": "Skyline Tower",
+      "code": "SKY-001",
+      "clientId": "comp1",
+      "clientName": "ProTrac Systems",
+      "status": "active",
+      "version": "1.0",
+      "createdAt": "2025-01-01T00:00:00Z",
+      "enabledModules": {
+        "progressTracker": true,
+        "dailyReports": true,
+        "defects": true,
+        "designIssues": true,
+        "safety": true,
+        "schedule": true,
+        "documents": true,
+        "resources": true,
+        "reporting": true,
+        "qrCodes": true,
+        "todos": true
+      }
+    },
+    {
+      "id": "proj2",
+      "name": "Harbor View Residences",
+      "code": "HVR-002",
+      "clientId": "comp1",
+      "clientName": "ProTrac Systems",
+      "status": "active",
+      "version": "2.1",
+      "createdAt": "2025-02-01T00:00:00Z",
+      "enabledModules": {
+        "progressTracker": true,
+        "dailyReports": true,
+        "defects": true,
+        "designIssues": true,
+        "safety": true,
+        "schedule": true,
+        "documents": true,
+        "resources": true,
+        "reporting": true,
+        "qrCodes": true,
+        "todos": true
+      }
+    },
+    {
+      "id": "proj3",
+      "name": "Metro Plaza Commercial Complex",
+      "code": "MPC-003",
+      "clientId": "comp2",
+      "clientName": "ABC Construction",
+      "status": "active",
+      "version": "1.5",
+      "createdAt": "2025-03-15T00:00:00Z",
+      "enabledModules": {
+        "progressTracker": true,
+        "dailyReports": true,
+        "defects": true,
+        "designIssues": true,
+        "safety": true,
+        "schedule": true,
+        "documents": true,
+        "resources": true,
+        "reporting": true,
+        "qrCodes": true,
+        "todos": true
+      }
+    },
+    {
+      "id": "proj4",
+      "name": "Green Valley Apartments",
+      "code": "GVA-004",
+      "clientId": "comp1",
+      "clientName": "ProTrac Systems",
+      "status": "active",
+      "version": "3.0",
+      "createdAt": "2025-04-20T00:00:00Z",
+      "enabledModules": {
+        "progressTracker": true,
+        "dailyReports": true,
+        "defects": true,
+        "designIssues": true,
+        "safety": true,
+        "schedule": true,
+        "documents": true,
+        "resources": true,
+        "reporting": true,
+        "qrCodes": true,
+        "todos": true
+      }
+    },
+    {
+      "id": "proj5",
+      "name": "Riverside Office Park",
+      "code": "ROP-005",
+      "clientId": "comp2",
+      "clientName": "ABC Construction",
+      "status": "archived",
+      "version": "1.0",
+      "createdAt": "2024-11-10T00:00:00Z",
+      "enabledModules": {
+        "progressTracker": true,
+        "dailyReports": true,
+        "defects": true,
+        "designIssues": true,
+        "safety": true,
+        "schedule": true,
+        "documents": true,
+        "resources": true,
+        "reporting": true,
+        "qrCodes": true,
+        "todos": true
+      }
+    },
+    {
+      "id": "proj6",
+      "name": "Sunset Boulevard Mall",
+      "code": "SBM-006",
+      "clientId": "comp1",
+      "clientName": "ProTrac Systems",
+      "status": "active",
+      "version": "2.0",
+      "createdAt": "2025-05-05T00:00:00Z",
+      "enabledModules": {
+        "progressTracker": true,
+        "dailyReports": true,
+        "defects": true,
+        "designIssues": true,
+        "safety": true,
+        "schedule": true,
+        "documents": true,
+        "resources": true,
+        "reporting": true,
+        "qrCodes": true,
+        "todos": true
+      }
+    }
+  ],
+  "buildings": [
+    {
+      "id": "bld1",
+      "projectId": "proj1",
+      "name": "Building A",
+      "floors": [
+        {
+          "id": "flr1",
+          "name": "Ground Floor",
+          "rooms": [
+            {
+              "id": "rm1",
+              "name": "101",
+              "type": "Bedroom",
+              "area": 20,
+              "progress": 65,
+              "trades": [
+                {
+                  "tradeId": "trd1",
+                  "tradeName": "Conduit Installation",
+                  "categoryId": "cat1",
+                  "categoryName": "Electrical",
+                  "progress": 70,
+                  "isNA": false
+                },
+                {
+                  "tradeId": "trd2",
+                  "tradeName": "Wiring",
+                  "categoryId": "cat1",
+                  "categoryName": "Electrical",
+                  "progress": 60,
+                  "isNA": false
+                },
+                {
+                  "tradeId": "trd3",
+                  "tradeName": "Fixtures",
+                  "categoryId": "cat1",
+                  "categoryName": "Electrical",
+                  "progress": 50,
+                  "isNA": false
+                },
+                {
+                  "tradeId": "trd4",
+                  "tradeName": "Rough-in",
+                  "categoryId": "cat2",
+                  "categoryName": "Plumbing",
+                  "progress": 80,
+                  "isNA": false
+                },
+                {
+                  "tradeId": "trd5",
+                  "tradeName": "Fixtures",
+                  "categoryId": "cat2",
+                  "categoryName": "Plumbing",
+                  "progress": 70,
+                  "isNA": false
+                },
+                {
+                  "tradeId": "trd6",
+                  "tradeName": "Painting",
+                  "categoryId": "cat3",
+                  "categoryName": "Finishes",
+                  "progress": 40,
+                  "isNA": false
+                },
+                {
+                  "tradeId": "trd7",
+                  "tradeName": "Flooring",
+                  "categoryId": "cat3",
+                  "categoryName": "Finishes",
+                  "progress": 60,
+                  "isNA": false
+                },
+                {
+                  "tradeId": "trd9",
+                  "tradeName": "Ductwork",
+                  "categoryId": "cat4",
+                  "categoryName": "HVAC",
+                  "progress": 75,
+                  "isNA": false
+                }
+              ]
+            },
+            {
+              "id": "rm2",
+              "name": "102",
+              "type": "Bathroom",
+              "area": 8,
+              "progress": 80,
+              "trades": [
+                {
+                  "tradeId": "trd1",
+                  "tradeName": "Conduit Installation",
+                  "categoryId": "cat1",
+                  "categoryName": "Electrical",
+                  "progress": 90,
+                  "isNA": false
+                },
+                {
+                  "tradeId": "trd2",
+                  "tradeName": "Wiring",
+                  "categoryId": "cat1",
+                  "categoryName": "Electrical",
+                  "progress": 85,
+                  "isNA": false
+                },
+                {
+                  "tradeId": "trd3",
+                  "tradeName": "Fixtures",
+                  "categoryId": "cat1",
+                  "categoryName": "Electrical",
+                  "progress": 75,
+                  "isNA": false
+                },
+                {
+                  "tradeId": "trd4",
+                  "tradeName": "Rough-in",
+                  "categoryId": "cat2",
+                  "categoryName": "Plumbing",
+                  "progress": 90,
+                  "isNA": false
+                },
+                {
+                  "tradeId": "trd5",
+                  "tradeName": "Fixtures",
+                  "categoryId": "cat2",
+                  "categoryName": "Plumbing",
+                  "progress": 80,
+                  "isNA": false
+                },
+                {
+                  "tradeId": "trd8",
+                  "tradeName": "Tiling",
+                  "categoryId": "cat3",
+                  "categoryName": "Finishes",
+                  "progress": 70,
+                  "isNA": false
+                },
+                {
+                  "tradeId": "trd6",
+                  "tradeName": "Painting",
+                  "categoryId": "cat3",
+                  "categoryName": "Finishes",
+                  "progress": 65,
+                  "isNA": false
+                }
+              ]
+            },
+            {
+              "id": "rm3",
+              "name": "103",
+              "type": "Living Room",
+              "area": 35,
+              "progress": 45,
+              "trades": [
+                {
+                  "tradeId": "trd1",
+                  "tradeName": "Conduit Installation",
+                  "categoryId": "cat1",
+                  "categoryName": "Electrical",
+                  "progress": 50,
+                  "isNA": false
+                },
+                {
+                  "tradeId": "trd2",
+                  "tradeName": "Wiring",
+                  "categoryId": "cat1",
+                  "categoryName": "Electrical",
+                  "progress": 45,
+                  "isNA": false
+                },
+                {
+                  "tradeId": "trd3",
+                  "tradeName": "Fixtures",
+                  "categoryId": "cat1",
+                  "categoryName": "Electrical",
+                  "progress": 30,
+                  "isNA": false
+                },
+                {
+                  "tradeId": "trd6",
+                  "tradeName": "Painting",
+                  "categoryId": "cat3",
+                  "categoryName": "Finishes",
+                  "progress": 40,
+                  "isNA": false
+                },
+                {
+                  "tradeId": "trd7",
+                  "tradeName": "Flooring",
+                  "categoryId": "cat3",
+                  "categoryName": "Finishes",
+                  "progress": 50,
+                  "isNA": false
+                },
+                {
+                  "tradeId": "trd9",
+                  "tradeName": "Ductwork",
+                  "categoryId": "cat4",
+                  "categoryName": "HVAC",
+                  "progress": 55,
+                  "isNA": false
+                },
+                {
+                  "tradeId": "trd10",
+                  "tradeName": "Equipment Installation",
+                  "categoryId": "cat4",
+                  "categoryName": "HVAC",
+                  "progress": 35,
+                  "isNA": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "flr2",
+          "name": "1st Floor",
+          "rooms": [
+            {
+              "id": "rm4",
+              "name": "201",
+              "type": "Bedroom",
+              "area": 22,
+              "progress": 30,
+              "trades": [
+                {
+                  "tradeId": "trd1",
+                  "tradeName": "Conduit Installation",
+                  "categoryId": "cat1",
+                  "categoryName": "Electrical",
+                  "progress": 35,
+                  "isNA": false
+                },
+                {
+                  "tradeId": "trd2",
+                  "tradeName": "Wiring",
+                  "categoryId": "cat1",
+                  "categoryName": "Electrical",
+                  "progress": 30,
+                  "isNA": false
+                },
+                {
+                  "tradeId": "trd3",
+                  "tradeName": "Fixtures",
+                  "categoryId": "cat1",
+                  "categoryName": "Electrical",
+                  "progress": 20,
+                  "isNA": false
+                },
+                {
+                  "tradeId": "trd4",
+                  "tradeName": "Rough-in",
+                  "categoryId": "cat2",
+                  "categoryName": "Plumbing",
+                  "progress": 40,
+                  "isNA": false
+                },
+                {
+                  "tradeId": "trd5",
+                  "tradeName": "Fixtures",
+                  "categoryId": "cat2",
+                  "categoryName": "Plumbing",
+                  "progress": 25,
+                  "isNA": false
+                },
+                {
+                  "tradeId": "trd6",
+                  "tradeName": "Painting",
+                  "categoryId": "cat3",
+                  "categoryName": "Finishes",
+                  "progress": 15,
+                  "isNA": false
+                },
+                {
+                  "tradeId": "trd7",
+                  "tradeName": "Flooring",
+                  "categoryId": "cat3",
+                  "categoryName": "Finishes",
+                  "progress": 30,
+                  "isNA": false
+                },
+                {
+                  "tradeId": "trd9",
+                  "tradeName": "Ductwork",
+                  "categoryId": "cat4",
+                  "categoryName": "HVAC",
+                  "progress": 35,
+                  "isNA": false
+                }
+              ]
+            },
+            {
+              "id": "rm5",
+              "name": "202",
+              "type": "Bedroom",
+              "area": 20,
+              "progress": 25,
+              "trades": [
+                {
+                  "tradeId": "trd1",
+                  "tradeName": "Conduit Installation",
+                  "categoryId": "cat1",
+                  "categoryName": "Electrical",
+                  "progress": 30,
+                  "isNA": false
+                },
+                {
+                  "tradeId": "trd2",
+                  "tradeName": "Wiring",
+                  "categoryId": "cat1",
+                  "categoryName": "Electrical",
+                  "progress": 25,
+                  "isNA": false
+                },
+                {
+                  "tradeId": "trd3",
+                  "tradeName": "Fixtures",
+                  "categoryId": "cat1",
+                  "categoryName": "Electrical",
+                  "progress": 15,
+                  "isNA": false
+                },
+                {
+                  "tradeId": "trd4",
+                  "tradeName": "Rough-in",
+                  "categoryId": "cat2",
+                  "categoryName": "Plumbing",
+                  "progress": 35,
+                  "isNA": false
+                },
+                {
+                  "tradeId": "trd5",
+                  "tradeName": "Fixtures",
+                  "categoryId": "cat2",
+                  "categoryName": "Plumbing",
+                  "progress": 20,
+                  "isNA": false
+                },
+                {
+                  "tradeId": "trd6",
+                  "tradeName": "Painting",
+                  "categoryId": "cat3",
+                  "categoryName": "Finishes",
+                  "progress": 10,
+                  "isNA": false
+                },
+                {
+                  "tradeId": "trd7",
+                  "tradeName": "Flooring",
+                  "categoryId": "cat3",
+                  "categoryName": "Finishes",
+                  "progress": 25,
+                  "isNA": false
+                },
+                {
+                  "tradeId": "trd9",
+                  "tradeName": "Ductwork",
+                  "categoryId": "cat4",
+                  "categoryName": "HVAC",
+                  "progress": 30,
+                  "isNA": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bld2",
+      "projectId": "proj1",
+      "name": "Building B",
+      "floors": [
+        {
+          "id": "flr3",
+          "name": "Ground Floor",
+          "rooms": [
+            {
+              "id": "rm6",
+              "name": "101",
+              "type": "Office",
+              "area": 50,
+              "progress": 90,
+              "trades": [
+                {
+                  "tradeId": "trd1",
+                  "tradeName": "Conduit Installation",
+                  "categoryId": "cat1",
+                  "categoryName": "Electrical",
+                  "progress": 95,
+                  "isNA": false
+                },
+                {
+                  "tradeId": "trd2",
+                  "tradeName": "Wiring",
+                  "categoryId": "cat1",
+                  "categoryName": "Electrical",
+                  "progress": 90,
+                  "isNA": false
+                },
+                {
+                  "tradeId": "trd3",
+                  "tradeName": "Fixtures",
+                  "categoryId": "cat1",
+                  "categoryName": "Electrical",
+                  "progress": 85,
+                  "isNA": false
+                },
+                {
+                  "tradeId": "trd6",
+                  "tradeName": "Painting",
+                  "categoryId": "cat3",
+                  "categoryName": "Finishes",
+                  "progress": 90,
+                  "isNA": false
+                },
+                {
+                  "tradeId": "trd7",
+                  "tradeName": "Flooring",
+                  "categoryId": "cat3",
+                  "categoryName": "Finishes",
+                  "progress": 95,
+                  "isNA": false
+                },
+                {
+                  "tradeId": "trd9",
+                  "tradeName": "Ductwork",
+                  "categoryId": "cat4",
+                  "categoryName": "HVAC",
+                  "progress": 90,
+                  "isNA": false
+                },
+                {
+                  "tradeId": "trd10",
+                  "tradeName": "Equipment Installation",
+                  "categoryId": "cat4",
+                  "categoryName": "HVAC",
+                  "progress": 85,
+                  "isNA": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "tradeCategories": [
+    {
+      "id": "cat1",
+      "name": "Electrical",
+      "trades": [
+        {
+          "id": "trd1",
+          "name": "Conduit Installation",
+          "categoryId": "cat1"
+        },
+        {
+          "id": "trd2",
+          "name": "Wiring",
+          "categoryId": "cat1"
+        },
+        {
+          "id": "trd3",
+          "name": "Fixtures",
+          "categoryId": "cat1"
+        }
+      ]
+    },
+    {
+      "id": "cat2",
+      "name": "Plumbing",
+      "trades": [
+        {
+          "id": "trd4",
+          "name": "Rough-in",
+          "categoryId": "cat2"
+        },
+        {
+          "id": "trd5",
+          "name": "Fixtures",
+          "categoryId": "cat2"
+        }
+      ]
+    },
+    {
+      "id": "cat3",
+      "name": "Finishes",
+      "trades": [
+        {
+          "id": "trd6",
+          "name": "Painting",
+          "categoryId": "cat3"
+        },
+        {
+          "id": "trd7",
+          "name": "Flooring",
+          "categoryId": "cat3"
+        },
+        {
+          "id": "trd8",
+          "name": "Tiling",
+          "categoryId": "cat3"
+        }
+      ]
+    },
+    {
+      "id": "cat4",
+      "name": "HVAC",
+      "trades": [
+        {
+          "id": "trd9",
+          "name": "Ductwork",
+          "categoryId": "cat4"
+        },
+        {
+          "id": "trd10",
+          "name": "Equipment Installation",
+          "categoryId": "cat4"
+        }
+      ]
+    }
+  ],
+  "roomTypes": [
+    "Bedroom",
+    "Bathroom",
+    "Living Room",
+    "Kitchen",
+    "Office",
+    "Conference Room",
+    "Lobby"
+  ],
+  "todos": [
+    {
+      "id": "todo1",
+      "reference": "TD-2025-001",
+      "projectId": "proj1",
+      "title": "Review electrical plans for Building A",
+      "notes": "Need to review and approve the updated electrical schematics for Building A, Ground Floor. Check for compliance with local codes.",
+      "priority": "high",
+      "status": "open",
+      "assignedToId": "user1",
+      "assignedToName": "John Smith",
+      "assignedToCompany": "ProTrac Systems",
+      "requiredCompletionDate": "2025-10-20T00:00:00Z",
+      "attachments": [],
+      "responses": [],
+      "createdBy": "user1",
+      "createdByName": "Demo User",
+      "createdAt": "2025-10-14T08:30:00Z",
+      "syncStatus": "synced"
+    },
+    {
+      "id": "todo2",
+      "reference": "TD-2025-002",
+      "projectId": "proj1",
+      "title": "Coordinate material delivery",
+      "notes": "Schedule delivery of flooring materials for rooms 201-205. Contact supplier to confirm availability.",
+      "priority": "medium",
+      "status": "open",
+      "assignedToId": "comp2",
+      "assignedToName": "Jane Doe",
+      "assignedToCompany": "ABC Construction",
+      "requiredCompletionDate": "2025-10-18T00:00:00Z",
+      "attachments": [],
+      "responses": [],
+      "createdBy": "user1",
+      "createdByName": "Demo User",
+      "createdAt": "2025-10-13T10:15:00Z",
+      "syncStatus": "synced"
+    },
+    {
+      "id": "todo3",
+      "reference": "TD-2025-003",
+      "projectId": "proj1",
+      "title": "Update progress tracker",
+      "notes": "Update completion percentages for all rooms in Building B after today's inspection.",
+      "priority": "low",
+      "status": "completed",
+      "assignedToId": "user1",
+      "assignedToName": "Demo User",
+      "assignedToCompany": "ProTrac Systems",
+      "completedAt": "2025-10-14T14:30:00Z",
+      "completedById": "user1",
+      "completedByName": "Demo User",
+      "attachments": [],
+      "responses": [
+        {
+          "id": "resp1",
+          "userId": "user1",
+          "userName": "Demo User",
+          "userCompany": "ProTrac Systems",
+          "message": "All progress updated as of inspection",
+          "attachments": [],
+          "status": "completed",
+          "timestamp": "2025-10-14T14:30:00Z"
+        }
+      ],
+      "createdBy": "user1",
+      "createdByName": "Demo User",
+      "createdAt": "2025-10-14T09:00:00Z",
+      "syncStatus": "synced"
+    },
+    {
+      "id": "todo4",
+      "reference": "TD-2025-004",
+      "projectId": "proj1",
+      "title": "Submit weekly safety report",
+      "notes": "Compile and submit the weekly safety report highlighting this week's incidents and corrective actions.",
+      "priority": "high",
+      "status": "open",
+      "assignedToId": "comp3",
+      "assignedToName": "Bob Johnson",
+      "assignedToCompany": "XYZ Electrical",
+      "requiredCompletionDate": "2025-10-17T00:00:00Z",
+      "attachments": [],
+      "responses": [],
+      "createdBy": "user1",
+      "createdByName": "Demo User",
+      "createdAt": "2025-10-12T16:45:00Z",
+      "syncStatus": "synced"
+    }
+  ],
+  "defects": [
+    {
+      "id": "1",
+      "projectId": "proj1",
+      "title": "Leaking Pipe in Restroom",
+      "description": "Water leaking from pipe connection under sink",
+      "location": "Building A / 2nd Floor / Room 203",
+      "buildingId": "bld1",
+      "floorId": "flr2",
+      "roomId": "rm4",
+      "status": "open",
+      "severity": "high",
+      "assignedTo": "John Smith",
+      "assignedToCompany": "Plumbing Co.",
+      "dueDate": "2025-10-20",
+      "createdAt": "2025-10-14",
+      "trade": "Plumbing",
+      "tradeId": "trd4",
+      "photos": [],
+      "responses": [
+        {
+          "id": "r1",
+          "userId": "user1",
+          "userName": "Site Manager",
+          "userCompany": "ProTrac Systems",
+          "message": "Defect logged. Please address urgently.",
+          "photos": [],
+          "timestamp": "2025-10-14T09:00:00Z"
+        }
+      ],
+      "createdBy": "user1",
+      "createdByName": "Demo User",
+      "syncStatus": "synced"
+    },
+    {
+      "id": "2",
+      "projectId": "proj1",
+      "title": "Cracked Window Pane",
+      "description": "Large crack in window glass",
+      "location": "Building A / 1st Floor / Room 101",
+      "buildingId": "bld1",
+      "floorId": "flr1",
+      "roomId": "rm1",
+      "status": "in_progress",
+      "severity": "medium",
+      "assignedTo": "Jane Doe",
+      "assignedToCompany": "Glazing Inc.",
+      "dueDate": "2025-10-22",
+      "createdAt": "2025-10-13",
+      "trade": "Finishes",
+      "tradeId": "trd6",
+      "photos": [],
+      "responses": [],
+      "createdBy": "user1",
+      "createdByName": "Demo User",
+      "syncStatus": "synced"
+    }
+  ],
+  "safetyReports": [
+    {
+      "id": "1",
+      "projectId": "proj1",
+      "reportNumber": "SAF-2025-001",
+      "title": "Missing Safety Guardrails",
+      "description": "Temporary guardrails not installed on 4th floor perimeter",
+      "location": "Building A / 4th Floor",
+      "buildingId": "bld1",
+      "floorId": "flr2",
+      "status": "open",
+      "severity": "critical",
+      "assignedTo": "ABC Construction",
+      "assignedToCompany": "ABC Construction",
+      "dueDate": "2025-10-17",
+      "createdAt": "2025-10-14",
+      "trade": "General",
+      "photos": [],
+      "items": [
+        {
+          "id": "si1",
+          "subject": "Missing Guardrails",
+          "description": "North and west perimeter missing temporary guardrails",
+          "actionTaken": "Work suspended in area until guardrails installed",
+          "photos": []
+        }
+      ],
+      "responses": [],
+      "createdBy": "user1",
+      "createdByName": "Demo User",
+      "syncStatus": "synced"
+    },
+    {
+      "id": "2",
+      "projectId": "proj1",
+      "reportNumber": "SAF-2025-002",
+      "title": "PPE Compliance Check",
+      "description": "Workers observed without proper hard hats",
+      "location": "Building B / Ground Floor",
+      "buildingId": "bld2",
+      "floorId": "flr3",
+      "status": "closed",
+      "severity": "major",
+      "assignedTo": "XYZ Electrical",
+      "assignedToCompany": "XYZ Electrical",
+      "dueDate": "2025-10-19",
+      "createdAt": "2025-10-13",
+      "trade": "Electrical",
+      "actionResponse": "Safety briefing conducted, PPE distributed",
+      "photos": [],
+      "items": [
+        {
+          "id": "si2",
+          "subject": "PPE Violation",
+          "description": "3 workers without hard hats",
+          "actionTaken": "Safety briefing conducted, PPE distributed",
+          "photos": []
+        }
+      ],
+      "responses": [],
+      "createdBy": "user1",
+      "createdByName": "Demo User",
+      "syncStatus": "synced"
+    },
+    {
+      "id": "3",
+      "projectId": "proj1",
+      "reportNumber": "SAF-2025-003",
+      "title": "Fire Extinguisher Inspection",
+      "description": "Monthly inspection completed",
+      "location": "Building A / All Floors",
+      "buildingId": "bld1",
+      "status": "closed",
+      "severity": "minor",
+      "assignedTo": "Safety Officer",
+      "assignedToCompany": "ProTrac Systems",
+      "dueDate": "2025-10-15",
+      "createdAt": "2025-10-12",
+      "trade": "Safety",
+      "actionResponse": "All fire extinguishers inspected and tagged",
+      "photos": [],
+      "items": [
+        {
+          "id": "si3",
+          "subject": "Monthly Fire Extinguisher Inspection",
+          "description": "Routine monthly inspection of all fire extinguishers",
+          "actionTaken": "All units inspected, tags updated",
+          "photos": []
+        }
+      ],
+      "responses": [],
+      "createdBy": "user1",
+      "createdByName": "Demo User",
+      "syncStatus": "synced"
+    }
+  ],
+  "schedule": [
+    {
+      "id": "1",
+      "projectId": "proj1",
+      "name": "Foundation Work",
+      "startDate": "2025-09-01",
+      "endDate": "2025-09-30",
+      "progress": 100,
+      "status": "completed",
+      "dependencies": [],
+      "assignedTo": "ABC Construction"
+    },
+    {
+      "id": "2",
+      "projectId": "proj1",
+      "name": "Structural Framework",
+      "startDate": "2025-10-01",
+      "endDate": "2025-10-31",
+      "progress": 75,
+      "status": "in_progress",
+      "dependencies": ["1"],
+      "assignedTo": "ABC Construction"
+    },
+    {
+      "id": "3",
+      "projectId": "proj1",
+      "name": "MEP Rough-in",
+      "startDate": "2025-10-15",
+      "endDate": "2025-11-15",
+      "progress": 30,
+      "status": "in_progress",
+      "dependencies": ["2"],
+      "assignedTo": "XYZ Electrical"
+    },
+    {
+      "id": "4",
+      "projectId": "proj1",
+      "name": "Interior Finishes",
+      "startDate": "2025-11-01",
+      "endDate": "2025-12-15",
+      "progress": 0,
+      "status": "pending",
+      "dependencies": ["3"],
+      "assignedTo": "ABC Construction"
+    }
+  ],
+  "roles": [
+    {
+      "id": "1",
+      "name": "Admin",
+      "isDefault": true,
+      "permissions": {
+        "progressTracker": {
+          "read": true,
+          "create": true,
+          "update": true,
+          "updateStatus": true
+        },
+        "dailyReports": {
+          "read": true,
+          "create": true,
+          "update": true,
+          "updateStatus": true
+        },
+        "defects": {
+          "read": true,
+          "create": true,
+          "update": true,
+          "updateStatus": true
+        },
+        "designIssues": {
+          "read": true,
+          "create": true,
+          "update": true,
+          "updateStatus": true
+        },
+        "safety": {
+          "read": true,
+          "create": true,
+          "update": true,
+          "updateStatus": true
+        },
+        "schedule": {
+          "read": true,
+          "create": true,
+          "update": true,
+          "updateStatus": true
+        },
+        "documents": {
+          "read": true,
+          "create": true,
+          "update": true,
+          "updateStatus": true
+        },
+        "resources": {
+          "read": true,
+          "create": true,
+          "update": true,
+          "updateStatus": true
+        }
+      }
+    },
+    {
+      "id": "2",
+      "name": "Engineer",
+      "isDefault": true,
+      "permissions": {
+        "progressTracker": {
+          "read": true,
+          "create": true,
+          "update": true,
+          "updateStatus": true
+        },
+        "dailyReports": {
+          "read": true,
+          "create": true,
+          "update": true,
+          "updateStatus": false
+        },
+        "defects": {
+          "read": true,
+          "create": true,
+          "update": true,
+          "updateStatus": true
+        },
+        "designIssues": {
+          "read": true,
+          "create": true,
+          "update": true,
+          "updateStatus": true
+        },
+        "safety": {
+          "read": true,
+          "create": true,
+          "update": false,
+          "updateStatus": false
+        },
+        "schedule": {
+          "read": true,
+          "create": false,
+          "update": false,
+          "updateStatus": false
+        },
+        "documents": {
+          "read": true,
+          "create": true,
+          "update": false,
+          "updateStatus": false
+        },
+        "resources": {
+          "read": true,
+          "create": false,
+          "update": false,
+          "updateStatus": false
+        }
+      }
+    },
+    {
+      "id": "3",
+      "name": "Contractor",
+      "isDefault": true,
+      "permissions": {
+        "progressTracker": {
+          "read": true,
+          "create": false,
+          "update": false,
+          "updateStatus": false
+        },
+        "dailyReports": {
+          "read": true,
+          "create": true,
+          "update": true,
+          "updateStatus": false
+        },
+        "defects": {
+          "read": true,
+          "create": false,
+          "update": true,
+          "updateStatus": true
+        },
+        "designIssues": {
+          "read": true,
+          "create": false,
+          "update": true,
+          "updateStatus": false
+        },
+        "safety": {
+          "read": true,
+          "create": true,
+          "update": true,
+          "updateStatus": false
+        },
+        "schedule": {
+          "read": true,
+          "create": false,
+          "update": false,
+          "updateStatus": false
+        },
+        "documents": {
+          "read": true,
+          "create": false,
+          "update": false,
+          "updateStatus": false
+        },
+        "resources": {
+          "read": true,
+          "create": false,
+          "update": false,
+          "updateStatus": false
+        }
+      }
+    },
+    {
+      "id": "4",
+      "name": "Inspector",
+      "isDefault": false,
+      "permissions": {
+        "progressTracker": {
+          "read": true,
+          "create": false,
+          "update": true,
+          "updateStatus": true
+        },
+        "dailyReports": {
+          "read": true,
+          "create": false,
+          "update": false,
+          "updateStatus": false
+        },
+        "defects": {
+          "read": true,
+          "create": true,
+          "update": true,
+          "updateStatus": true
+        },
+        "designIssues": {
+          "read": true,
+          "create": true,
+          "update": true,
+          "updateStatus": true
+        },
+        "safety": {
+          "read": true,
+          "create": true,
+          "update": true,
+          "updateStatus": true
+        },
+        "schedule": {
+          "read": true,
+          "create": false,
+          "update": false,
+          "updateStatus": false
+        },
+        "documents": {
+          "read": true,
+          "create": false,
+          "update": false,
+          "updateStatus": false
+        },
+        "resources": {
+          "read": true,
+          "create": false,
+          "update": false,
+          "updateStatus": false
+        }
+      }
+    }
+  ],
+  "systemSettings": {
+    "databaseSource": "local",
+    "autoBackup": true,
+    "backupFrequency": "daily",
+    "lastBackup": "2025-10-14T02:00:00Z",
+    "nextScheduledBackup": "2025-10-15T02:00:00Z",
+    "backupDestination": "firebase",
+    "betaFeatures": false,
+    "maintenanceMode": false
+  },
+  "databaseCollections": [
+    {
+      "id": "users",
+      "name": "Users",
+      "count": 5,
+      "description": "User accounts and profiles"
+    },
+    {
+      "id": "projects",
+      "name": "Projects",
+      "count": 6,
+      "description": "Project configurations"
+    },
+    {
+      "id": "dailyReports",
+      "name": "Daily Reports",
+      "count": 0,
+      "description": "Daily construction reports"
+    },
+    {
+      "id": "defects",
+      "name": "Defects",
+      "count": 2,
+      "description": "Defect tracking and management"
+    },
+    {
+      "id": "designIssues",
+      "name": "Design Issues",
+      "count": 0,
+      "description": "Design coordination issues"
+    },
+    {
+      "id": "safetyReports",
+      "name": "Safety Reports",
+      "count": 3,
+      "description": "Safety incident reports"
+    },
+    {
+      "id": "resources",
+      "name": "Resources",
+      "count": 0,
+      "description": "Resource management"
+    },
+    {
+      "id": "documents",
+      "name": "Documents",
+      "count": 0,
+      "description": "Project documents"
+    },
+    {
+      "id": "progressTracker",
+      "name": "Progress Tracker",
+      "count": 6,
+      "description": "Construction progress tracking"
+    }
+  ]
+}

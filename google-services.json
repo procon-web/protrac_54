@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "782122418833",
+    "firebase_url": "https://studio-5743264337-8deed-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "studio-5743264337-8deed",
+    "storage_bucket": "studio-5743264337-8deed.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:782122418833:android:1050fa5506cdbe1ee73530",
+        "android_client_info": {
+          "package_name": "app.rork.protrac_project_management"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyATLPZLQjx2LQuXFL7ffdHkt4X62gg7Y7M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
